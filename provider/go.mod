@@ -255,3 +255,5 @@ require (
 	gotest.tools/v3 v3.5.2 // indirect
 	lukechampine.com/frand v1.5.1 // indirect
 )
+
+replace github.com/filipowm/terraform-provider-unifi => github.com/grimmauld-place/terraform-provider-unifi v1.0.0-grimmauld.1
