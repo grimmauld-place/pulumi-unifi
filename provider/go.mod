@@ -256,4 +256,4 @@ require (
 	lukechampine.com/frand v1.5.1 // indirect
 )
 
-replace github.com/filipowm/terraform-provider-unifi => github.com/grimmauld-place/terraform-provider-unifi v1.0.0-grimmauld.1
+replace github.com/filipowm/terraform-provider-unifi => github.com/grimmauld-place/terraform-provider-unifi v1.0.0-grimmauld.2
